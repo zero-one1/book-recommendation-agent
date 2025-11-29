@@ -52,7 +52,7 @@ Flask server connected to Google Gemini API (gemini-2.0-flash).
 
 🚀 How to Run the Project Locally
 1. Clone the repository
-git clone https://github.com/your-username/your-repo-name.git
+git clone https://github.com/zero-one1/book-recommendation-agent
 
 2. Install dependencies
 pip install -r requirements.txt
