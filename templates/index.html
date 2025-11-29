@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AI Book Agent</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1 class="title">📚 AI Book Recommendation Agent</h1>
+
+
+    <div class="input-box">
+      <input id="mood" type="text" placeholder="Enter your mood (e.g., happy, sad)">
+      
+      <select id="genre">
+        <option value="">Select Genre (Optional)</option>
+        <option value="Romance">Romance</option>
+        <option value="Thriller">Thriller</option>
+        <option value="Fantasy">Fantasy</option>
+        <option value="Self-help">Self-help</option>
+        <option value="Horror">Horror</option>
+        <option value="Comedy">Comedy</option>
+        <option value="Biography">Biography</option>
+        <option value="Sci-fi">Sci-Fi</option>
+        <option value="Mystery">Mystery</option>
+      </select>
+
+      <button onclick="getBooks()">Get Recommendations</button>
+    </div>
+
+    <div id="loader" class="loader hidden"></div>
+
+    <div id="result" class="result-card hidden"></div>
+  </div>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
